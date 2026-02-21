@@ -72,3 +72,10 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+/[Aa]ssets/SerializedUdonPrograms.meta
+/[Aa]ssets/SerializedUdonPrograms/*
+/[Aa]ssets/UdonSharp.meta
+/[Aa]ssets/UdonSharp/*
+/[Aa]ssets/[Ss]cenes/VRCDefaultWorldScene.meta
+/[Aa]ssets/[Ss]cenes/VRCDefaultWorldScene/*

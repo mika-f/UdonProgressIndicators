@@ -1,0 +1,18 @@
+{
+  "name": "cat.natsuneko.udon-progress-indicators",
+  "version": "1.0.1",
+  "description": "A collection of progress indicators for UdonSharp, designed to be easy to use and customizable.",
+  "displayName": "Udon Progress Indicators",
+  "unity": "2022.2",
+  "dependencies": {},
+  "documentationUrl": "https://docs.natsuneko.cat/en-us/udon-progress-indicators/",
+  "licensesUrl": "https://github.com/mika-f/udon-progress-indicators/blob/main/LICENSE",
+  "vpmDependencies": {},
+  "license": "MIT",
+  "keywords": [],
+  "author": {
+    "name": "Natsuneko",
+    "email": "me@natsuneko.cat",
+    "url": "https://natsuneko.cat"
+  }
+}
