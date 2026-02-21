@@ -2,9 +2,9 @@
 
 This is a collection of progress indicators for UdonSharp. They are designed to be easy to use and customizable.
 
-| Circular Progress Indicator                                                                       | Linear Progress Indicator                                                                         |
-| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| https://images.natsuneko.com/8278f4b7d55669ba1362c1371140c1e5a2d1a740a637dd8fe89da9cdbc0fa55c.mp4 | https://images.natsuneko.com/dc69de773a586f4848425515fdb28fe06761147020454ce7520dd74b5c1ff1da.mp4 |
+| Circular Progress Indicator                                                                            | Linear Progress Indicator                                                                              |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| ![](https://images.natsuneko.com/521e5caebc991246f3b32e71969b527357fd67d07978615dccb9d6a9f5c662df.gif) | ![](https://images.natsuneko.com/d6c6d42c11f648a174ad9c9d0d9136c89ee8ea4ee82aa299241bbebccd9f316c.gif) |
 
 ## Install
 
