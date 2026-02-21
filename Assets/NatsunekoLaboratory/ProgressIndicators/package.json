@@ -1,6 +1,6 @@
 {
   "name": "cat.natsuneko.udon-progress-indicators",
-  "version": "1.0.1",
+  "version": "0.1.1",
   "description": "A collection of progress indicators for UdonSharp, designed to be easy to use and customizable.",
   "displayName": "Udon Progress Indicators",
   "unity": "2022.2",
